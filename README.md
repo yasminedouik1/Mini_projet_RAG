@@ -10,9 +10,8 @@ Outil pédagogique, ne remplace pas un avis médical.
     ollama pull llama3.1:8b
 
 ## Lancement
-1. Placer les PDF dans `data/`.
-2. `streamlit run app.py`
-3. Cliquer sur « Indexer le corpus », puis poser une question.
+1. `streamlit run app.py`
+2. Cliquer sur « Indexer le corpus », puis poser une question.
 
 ## Corpus (Haute Autorité de Santé)
 - Synthèse : https://has-sante.fr/upload/docs/application/pdf/2024-08/choix_et_durees_dantibiotherapie_synthese_actualisation_aout_2024__mel_v2.pdf
